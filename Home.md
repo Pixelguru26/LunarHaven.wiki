@@ -1,4 +1,5 @@
 Welcome to the LunarHaven wiki!
+
 (^ that was default, figured I'd keep it in.)
 
 # Overview
